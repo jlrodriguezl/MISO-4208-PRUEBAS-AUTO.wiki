@@ -1,6 +1,6 @@
 1. CARACTERÍSTICAS DE LAs APLICACIONES.
-OPEN SOURCE BILLING.
-Un panel de control atractivo con gráficos y métricas clave
+* OPEN SOURCE BILLING.
+Un panel de control atractivo con gráficos y métricas clave;
 Crea y envía facturas a tus clientes
 Crea y envía estimados a tus clientes
 Crear / administrar gastos
